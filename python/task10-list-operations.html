@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practical 10 — List Operations | Anjani Jaiswar</title>
+<style>
+*{box-sizing:border-box}body{font-family:'Segoe UI',Arial,sans-serif;background:#0b1020;color:#e2e8f0;margin:0;padding:36px 20px}
+.wrap{max-width:860px;margin:auto}a.back{color:#7dd3fc;text-decoration:none;font-weight:700}
+h1{color:#fff;margin:16px 0 4px}.sub{color:#94a3b8;margin-bottom:26px}
+h2{color:#fcd34d;font-size:17px;letter-spacing:1px;margin:26px 0 10px}
+pre{background:#0f172a;border:1px solid #263354;border-radius:14px;padding:20px;overflow-x:auto;font-size:14.5px;line-height:1.6;color:#dbeafe}
+pre.out{color:#86efac;border-color:#14532d}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Back to all practicals</a>
+<h1>Practical 10: List Operations</h1>
+<p class="sub">Python program by Anjani Jaiswar &bull; File: task10-list-operations.py</p>
+<h2>CODE</h2>
+<pre># Task 10: List of 10 elements, 3 of them strings. Perform any 5 list operations.
+items = [10, 20, &quot;Apple&quot;, 40, &quot;Banana&quot;, 60, 70, &quot;Mango&quot;, 90, 100]
+print(&quot;Original list:&quot;, items)
+
+# Operation 1: append() - add an element at the end
+items.append(110)
+print(&quot;1. After append(110):&quot;, items)
+
+# Operation 2: insert() - add an element at index 2
+items.insert(2, 30)
+print(&quot;2. After insert(2, 30):&quot;, items)
+
+# Operation 3: remove() - remove the first occurrence of a value
+items.remove(&quot;Banana&quot;)
+print(&quot;3. After remove(&#x27;Banana&#x27;):&quot;, items)
+
+# Operation 4: pop() - remove and return the last element
+removed = items.pop()
+print(&quot;4. After pop(), removed element:&quot;, removed)
+print(&quot;   List now:&quot;, items)
+
+# Operation 5: reverse() - reverse the order of the list
+items.reverse()
+print(&quot;5. After reverse():&quot;, items)</pre>
+<h2>OUTPUT</h2>
+<pre class="out">Original list: [10, 20, &#x27;Apple&#x27;, 40, &#x27;Banana&#x27;, 60, 70, &#x27;Mango&#x27;, 90, 100]
+1. After append(110): [10, 20, &#x27;Apple&#x27;, 40, &#x27;Banana&#x27;, 60, 70, &#x27;Mango&#x27;, 90, 100, 110]
+2. After insert(2, 30): [10, 20, 30, &#x27;Apple&#x27;, 40, &#x27;Banana&#x27;, 60, 70, &#x27;Mango&#x27;, 90, 100, 110]
+3. After remove(&#x27;Banana&#x27;): [10, 20, 30, &#x27;Apple&#x27;, 40, 60, 70, &#x27;Mango&#x27;, 90, 100, 110]
+4. After pop(), removed element: 110
+   List now: [10, 20, 30, &#x27;Apple&#x27;, 40, 60, 70, &#x27;Mango&#x27;, 90, 100]
+5. After reverse(): [100, 90, &#x27;Mango&#x27;, 70, 60, 40, &#x27;Apple&#x27;, 30, 20, 10]</pre>
+</div>
+</body>
+</html>
